@@ -15,3 +15,11 @@ x = y = z = 3
 print(x)
 print(y)
 print(z)
+
+
+
+student_age = 25
+salary_student = 50000.50
+student_name = "Rahul"
+is_empl = True
+print(student_age * "100")
