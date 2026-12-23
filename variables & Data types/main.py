@@ -1,6 +1,4 @@
-print("Hello! I am your Computer.")
-
-for i in range (1,11):
-    print(i)
-
-print(10+2)
+age = 10
+_x_y = 32
+name2 = "Santoba"
+#Python is a case sensitive Language...
