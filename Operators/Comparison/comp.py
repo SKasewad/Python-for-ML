@@ -5,4 +5,4 @@ age = int(input("Enter your Age:"))
 print("Age Checking: ",age > 25)
 
 credit_score = int(input("Enter Your credit score:"))
-print("Credit score checking:")
+print("Credit score checking:", credit_score > 750)
